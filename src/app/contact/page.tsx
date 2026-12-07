@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Clock, Mail, MapPin, Phone, Star } from 'lucide-react';
 
+import { BookingSection } from '@/components/sections/BookingSection';
 import { ContactForm } from '@/components/sections/ContactForm';
 import { PageHero } from '@/components/ui/PageHero';
 import { Section } from '@/components/ui/Section';
@@ -135,6 +136,13 @@ export default function ContactPage() {
           </div>
         </div>
       </Section>
+
+      <BookingSection
+        tone="muted"
+        eyebrow="Prefer to talk?"
+        title="Book a time that suits you"
+        intro="Skip the form and pick a slot straight from the calendar. A member of the ITZ Digital team will take it from there."
+      />
     </>
   );
 }

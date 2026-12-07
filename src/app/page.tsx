@@ -1,4 +1,5 @@
 import { BlogTeaser } from '@/components/sections/BlogTeaser';
+import { BookingSection } from '@/components/sections/BookingSection';
 import { ClientLogos } from '@/components/sections/ClientLogos';
 import { CtaBanner } from '@/components/sections/CtaBanner';
 import { FaqSection } from '@/components/sections/FaqSection';
@@ -60,6 +61,8 @@ export default function HomePage() {
         steps={home.howWeWork}
         tone="muted"
       />
+
+      <BookingSection />
 
       <div className="py-section lg:py-section-lg">
         <CtaBanner

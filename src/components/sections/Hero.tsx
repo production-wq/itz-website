@@ -1,8 +1,10 @@
 import Image from 'next/image';
 import { Star } from 'lucide-react';
 
+import { BookingButton } from '@/components/BookingButton';
 import { Button } from '@/components/ui/Button';
 import { getCalendlyUrl } from '@/lib/booking';
+import { cn } from '@/lib/cn';
 import { site } from '@/lib/site';
 
 export function Hero() {
@@ -57,24 +59,17 @@ export function Hero() {
 
             {/* Two CTAs: the original had one. A secondary path stops the
                 "not ready to talk to sales" visitor from bouncing. */}
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div className={cn('mt-9 flex flex-col gap-3 sm:flex-row', getCalendlyUrl() && 'sm:flex-wrap')}>
               <Button href="/contact" size="xl">
                 Get a Free Quote Today
               </Button>
               <Button href="/case-studies" variant="ghost" size="xl">
                 See Our Results
               </Button>
+              {/* Opens the Calendly popup. Renders nothing until the link is set. */}
+              <BookingButton variant="secondary" size="xl" />
             </div>
 
-            {/* Fast path to the calendar. Only shown once the Calendly link is set. */}
-            {getCalendlyUrl() ? (
-              <p className="mt-5 text-ink-600">
-                Prefer to talk?{' '}
-                <a href="#book" className="font-semibold text-blue-600 underline-offset-2 hover:underline">
-                  Book a call
-                </a>
-              </p>
-            ) : null}
 
             <div className="mt-9 inline-flex flex-wrap items-center gap-x-4 gap-y-2 rounded-pill glass px-5 py-3">
               <span className="flex gap-0.5" aria-hidden="true">

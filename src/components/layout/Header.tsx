@@ -7,6 +7,7 @@ import { ArrowRight, ChevronDown, Menu, Phone, X } from 'lucide-react';
 
 import { Logo } from './Logo';
 import { MobileNav } from './MobileNav';
+import { BookingButton } from '@/components/BookingButton';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/cn';
 import { mainNav, type NavItem } from '@/lib/nav';
@@ -172,6 +173,7 @@ export function Header() {
               <Phone className="h-4 w-4" aria-hidden="true" />
               <span className="hidden 2xl:inline">{site.phone}</span>
             </a>
+            <BookingButton variant="ghost" className="hidden xl:inline-flex" />
             <Button href="/contact">
               <span className="xl:hidden">Free Quote</span>
               <span className="hidden xl:inline">Get a Free Quote</span>

@@ -1,5 +1,4 @@
 import { BlogTeaser } from '@/components/sections/BlogTeaser';
-import { BookingSection } from '@/components/sections/BookingSection';
 import { ClientLogos } from '@/components/sections/ClientLogos';
 import { CtaBanner } from '@/components/sections/CtaBanner';
 import { FaqSection } from '@/components/sections/FaqSection';
@@ -62,13 +61,10 @@ export default function HomePage() {
         tone="muted"
       />
 
-      <BookingSection />
-
       <div className="py-section lg:py-section-lg">
         <CtaBanner
           title="Ready to level up your digital marketing plan?"
           highlight="level up"
-          bookingHref="#book"
           body="Tell us your market and your target job type. We'll come back with where the demand actually is and what it costs to capture it."
         />
       </div>

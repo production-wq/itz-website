@@ -3,6 +3,7 @@ import { Caveat, Figtree } from 'next/font/google';
 
 import './globals.css';
 import { CallRailTracking } from '@/components/CallRailTracking';
+import { FloatingBookButton } from '@/components/FloatingBookButton';
 import { Footer } from '@/components/layout/Footer';
 import { ScrollFx } from '@/components/motion/ScrollFx';
 import { Header } from '@/components/layout/Header';
@@ -129,6 +130,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <ScrollFx />
         <CallRailTracking />
+        <FloatingBookButton />
 
         <script
           type="application/ld+json"

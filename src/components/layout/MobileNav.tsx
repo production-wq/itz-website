@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { ChevronDown, MapPin, Phone } from 'lucide-react';
 
+import { BookingButton } from '@/components/BookingButton';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/cn';
 import { mainNav } from '@/lib/nav';
@@ -183,6 +184,7 @@ export function MobileNav({
           <Button href="/contact" size="lg" className="w-full" onClick={onClose}>
             Get a Free Quote Today
           </Button>
+          <BookingButton variant="ghost" size="lg" className="w-full" onOpen={onClose} />
 
           <div className="space-y-2 text-sm">
             <a

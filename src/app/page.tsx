@@ -68,6 +68,7 @@ export default function HomePage() {
         <CtaBanner
           title="Ready to level up your digital marketing plan?"
           highlight="level up"
+          bookingHref="#book"
           body="Tell us your market and your target job type. We'll come back with where the demand actually is and what it costs to capture it."
         />
       </div>

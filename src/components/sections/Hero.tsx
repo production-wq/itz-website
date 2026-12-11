@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { Star } from 'lucide-react';
 
 import { Button } from '@/components/ui/Button';
+import { getCalendlyUrl } from '@/lib/booking';
 import { site } from '@/lib/site';
 
 export function Hero() {
@@ -64,6 +65,16 @@ export function Hero() {
                 See Our Results
               </Button>
             </div>
+
+            {/* Fast path to the calendar. Only shown once the Calendly link is set. */}
+            {getCalendlyUrl() ? (
+              <p className="mt-5 text-ink-600">
+                Prefer to talk?{' '}
+                <a href="#book" className="font-semibold text-blue-600 underline-offset-2 hover:underline">
+                  Book a call
+                </a>
+              </p>
+            ) : null}
 
             <div className="mt-9 inline-flex flex-wrap items-center gap-x-4 gap-y-2 rounded-pill glass px-5 py-3">
               <span className="flex gap-0.5" aria-hidden="true">

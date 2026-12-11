@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/Button';
+import { getCalendlyUrl } from '@/lib/booking';
 import { cn } from '@/lib/cn';
 
 export function CtaBanner({
@@ -7,6 +8,7 @@ export function CtaBanner({
   highlight,
   body,
   className,
+  bookingHref = '/contact#book',
 }: {
   eyebrow?: string;
   title: string;
@@ -14,6 +16,8 @@ export function CtaBanner({
   highlight?: string;
   body?: string;
   className?: string;
+  /** Where "Book a Call" goes. Only shown once the Calendly link is configured. */
+  bookingHref?: string;
 }) {
   return (
     <div className={cn('container', className)}>
@@ -42,6 +46,11 @@ export function CtaBanner({
             <Button href="/contact" variant="onDark" size="lg">
               Get a Free Quote Today
             </Button>
+            {getCalendlyUrl() ? (
+              <Button href={bookingHref} variant="outlineOnDark" size="lg">
+                Book a Call
+              </Button>
+            ) : null}
             <Button href="/case-studies" variant="outlineOnDark" size="lg">
               See Case Studies
             </Button>
